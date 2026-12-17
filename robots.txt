@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedali-ui.github.io/mohamed-ali/two-hearts/sitemap.xml
